@@ -23,7 +23,7 @@ Beyond addressing the known issues above, we have several exciting features and 
 > * Add dynamic character sprites whose expressions change on the context and detect the emotion of the AI's dialogue responses.
 
 * **Gameplay Expansion:**
-> * Implement the core 'Crime Reenactment' gameplay mechanic enabling players.
+> * Implement the core 'Crime Reenactment' gameplay mechanic.
 
 * **Audio Integration:**
 > * Integrate sound effects to enhance immersion for key actions, UI interactions, dialogue progression, and atmospheric moments.
