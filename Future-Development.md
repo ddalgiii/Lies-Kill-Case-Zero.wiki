@@ -12,7 +12,7 @@ I know that there are areas needing improvement in the current version and activ
 
 * **Improving AI Interaction Stability (Timeouts):**
 > * **Issue:** The game occasionally experiences timeouts when waiting for responses from the locally run Ollama instance. This can interrupt gameplay flow.
-> * **Planned Action:**  Investigation suggests that the root cause of these timeouts could be API call efficiency, model response times, or network factors. > > Future work will focus on implementing migration strategies such as optimizing AI requests, adjusting timeout thresholds where appropriate, and improving error handling to make the interaction more robust and seamless.
+> * **Planned Action:**  Investigation suggests that the root cause of these timeouts could be API call efficiency, model response times, or network factors. Future work will focus on implementing migration strategies such as optimizing AI requests, adjusting timeout thresholds where appropriate, and improving error handling to make the interaction more robust and seamless.
 
 
 **Planned Features & Enhancements:**
