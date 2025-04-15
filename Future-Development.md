@@ -30,4 +30,4 @@ Beyond addressing the known issues above, we have several exciting features and 
 > * Compose an original soundtrack to match the game's mood and heighten the atmosphere during different gameplay phases.
 
 * **Technical Refinement:**
-> * Continue doe refactoring and optimization efforts to improve performance and maintainability. 
+> * Continue code refactoring and optimization efforts to improve performance and maintainability. 
