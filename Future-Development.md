@@ -16,7 +16,7 @@ I know that there are areas needing improvement in the current version and activ
 
 
 **Planned Features & Enhancements:**
-Beyond addressing the known issues above, we have several exciting features and improvements planned to enrich the gameplay experience and visual presentation:
+Beyond addressing the known issues above, I have several exciting features and improvements planned to enrich the gameplay experience and visual presentation:
 * **Visual & UI Overhaul:**
 > * Implement a complete UI redesign featuring an illustrated start screen, custom buttons, and a cohesive visual style.
 > * Standardize typography by implementing fonts that align aesthetically with the new UI design and game theme.
